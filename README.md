@@ -40,3 +40,23 @@ Expected signal keys (JSON input):
 - Add live Exchange Online cmdlet ingestion mode.
 - Add HTML report mode for incident handoff.
 - Add Pester tests for branch correctness.
+
+## SEO & AI Search Keywords
+**Primary search title:** SMTP AUTH vs Modern Auth Check for Microsoft 365
+
+**Target keywords:**
+- smtp auth disabled office 365
+- modern auth migration exchange online
+- legacy auth troubleshooting microsoft 365
+- smtp 535 authentication failed
+
+**High-intent AI search questions:**
+- Why SMTP AUTH fails in Microsoft 365?
+- How to migrate from legacy auth to modern auth?
+- What policy blocks SMTP authentication?
+
+**On-page SEO notes:**
+- Keep issue-first headings (problem -> diagnosis -> next step).
+- Include command examples with realistic placeholders only.
+- Repeat key terms naturally in H1/H2, intro, and troubleshooting sections.
+- Add incident outcome language: root cause, remediation, validation, prevention.
